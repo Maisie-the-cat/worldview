@@ -1,5 +1,5 @@
 {
-    "description": "Polarview / Coastlines",
+    "description": "Polarview / Coastlines (EPSG:3995)",
     "name": "Coastlines",
     "product": "static",
     "projections": {
