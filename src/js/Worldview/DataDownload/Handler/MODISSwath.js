@@ -49,7 +49,7 @@ Worldview.DataDownload.Handler.MODISSwath = function(config, model, spec) {
             ns.Results.TagNRT(productConfig.nrt),
             ns.Results.CollectPreferred(model.prefer),
             ns.Results.PreferredFilter(model.prefer), 
-            ns.Results.GeometryFromECHO(Worldview.Map.CRS_WGS_84),
+            ns.Results.GeometryFromECHO(),
             ns.Results.AntiMeridianMulti(MAX_DISTANCE),
             ns.Results.Transform(model.crs),
             ns.Results.ExtentFilter(model.crs, self.extents[model.crs]),
