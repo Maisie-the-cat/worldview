@@ -39,5 +39,5 @@ Worldview.DataDownload.Results.TagNRT = function(spec) {
     
     return self;
 
-}
+};
 
