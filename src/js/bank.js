@@ -105,7 +105,8 @@ SOTE.widget.Bank.handleMetaSuccess = function(data,status,xhr,args){
 				}					
 				
 				if(! (data[i][j].value in dupes) ){
-					self.data[data[i][j].category].items.push({label:data[i][j].label,sublabel:data[i][j].sublabel,value:data[i][j].value});
+					var categories = {"All":1};
+					self.data[data[i][j].category].items.push({label:data[i][j].label,sublabel:data[i][j].sublabel,value:data[i][j].value,categories:categories});
 					dupes[data[i][j].value] = 1;
 				}
 			}
@@ -180,10 +181,17 @@ SOTE.widget.Bank.prototype.render = function(){
 	
 	this.list = new SOTE.widget.List(this.id,{
 		data: this.data,
-		selected: this.selected[this.state]
+		selected: this.selected[this.state],
+		hide: true,
+		close: true,
+		filter: true,
+		search: false,
+		sortable: true,
+		onchange: SOTE.widget.Bank.handleFire,
+		args: this
 	});
 	
-	$("#"+this.id).bind("listchange", {self:this}, SOTE.widget.Bank.handleFire);
+	//$("#"+this.id).bind("listchange", {self:this}, SOTE.widget.Bank.handleFire);
 	
 	/*var m = this.meta[myVal];
 
@@ -208,8 +216,7 @@ SOTE.widget.Bank.prototype.render = function(){
 	
 };
 
-SOTE.widget.Bank.handleFire = function(e){
-	var self = e.data.self;
+SOTE.widget.Bank.handleFire = function(self){
 	self.fire();
 };
 
