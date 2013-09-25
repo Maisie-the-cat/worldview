@@ -81,7 +81,7 @@
             512
         ]
     },
-    "rendered": "MODIS_Terra_Chlorophyll_A",
+    "rendered": "MODIS_Chlorophyll_A",
     "startDate": "2012-04-07",
     "stops": [
         0.0,
