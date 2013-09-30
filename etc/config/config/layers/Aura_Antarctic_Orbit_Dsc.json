@@ -1,0 +1,26 @@
+{
+    "description": "Space-Track.org / Aura",
+    "name": "Orbital Track (Descending/Night)",
+    "parameters": {
+        "format": "image/png",
+        "layers": "Aura_Orbit_Dsc",
+        "transparent": "true"
+    },
+    "period": "daily",
+    "projections": {
+        "antarctic": {}
+    },
+    "properties": {
+        "tileSize": [
+            512,
+            512
+        ],
+        "transitionEffect": "none"
+    },
+    "type": "wms",
+    "url": [
+        "http://map2a.vis.earthdata.nasa.gov/wms/wms.php",
+        "http://map2b.vis.earthdata.nasa.gov/wms/wms.php",
+        "http://map2c.vis.earthdata.nasa.gov/wms/wms.php"
+    ]
+}
