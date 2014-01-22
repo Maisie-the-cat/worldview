@@ -5,7 +5,11 @@
             "title":    "Temperature (400 hPa, Day)",
             "subtitle": "Aqua / AIRS",
             "group":    "overlays",
-            "product":  "AIRX2RET_DAY"
+            "product":  "AIRX2RET_DAY",
+
+            "palette": {
+                "id":   "AIRS_T400_A"
+            }
         }
     }
 }
