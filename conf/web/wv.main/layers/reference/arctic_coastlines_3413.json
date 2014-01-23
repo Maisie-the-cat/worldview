@@ -1,7 +1,6 @@
 {
     "layers": {
         "arctic_coastlines_3413": {
-
             "id":       "arctic_coastlines_3413",
             "title":    "Coastlines",
             "subtitle": "OpenStreetMap / Coastlines",
@@ -10,6 +9,8 @@
             "format":   "image/png",
             "type":     "wmts",
             "tileSize": [ 512, 512 ],
+
+            "noTransition":     "true",
 
             "projections": {
                 "arctic": {
