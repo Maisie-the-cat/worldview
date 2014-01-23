@@ -9,7 +9,8 @@
             "product":  "MYD04_L2",
 
             "palette": {
-                "id":   "MODIS_Aqua_Aerosol"
+                "id":           "MODIS_Aqua_Aerosol",
+                "recommended":  ["orange_1"]
             }
         }
     }
