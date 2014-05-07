@@ -110,4 +110,3 @@ json_options["indent"] = 4
 json_options["separators"] = (',', ': ')
 
 print json.dumps(wv, **json_options)
-
