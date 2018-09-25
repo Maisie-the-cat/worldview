@@ -1,62 +1,131 @@
 import React from 'react';
-import { Button, Modal, ModalHeader, ModalBody, ModalFooter } from 'reactstrap';
+import { Modal, ModalHeader, ModalBody } from 'reactstrap';
 
-class ModalExample extends React.Component {
-  constructor(props) {
-    super(props);
-    this.state = {
-      // modal: false,
-      modal: true,
-      backdrop: true
-    };
-
-    this.buttonLabel = 'testing';
-
-    this.toggle = this.toggle.bind(this);
-    this.changeBackdrop = this.changeBackdrop.bind(this);
-  }
-
-  toggle() {
-    this.setState({
-      modal: !this.state.modal
-    });
-  }
-
-  changeBackdrop(e) {
-    let value = e.target.value;
-    if (value !== 'static') {
-      value = JSON.parse(value);
-    }
-    this.setState({ backdrop: value });
-  }
-
+class ModalStart extends React.Component {
   render() {
-
-    const quickButtonStyle = {
-      'position': 'absolute',
-      'top': '0',
-      'right': '0',
-      'z-index': '999',
-      'height': '24px',
-      'width': '96px',
-    };
-
     return (
       <div>
-        {/* <Button color="danger" style={quickButtonStyle} onClick={this.toggle}>Start Tour</Button> */}
-        <Modal isOpen={this.state.modal} toggle={this.toggle} wrapClassName='tour tour-start' className={this.props.className} backdrop={this.state.backdrop}>
-          <ModalHeader toggle={this.toggle}>Modal title</ModalHeader>
+        <Modal isOpen={this.props.modalStart} toggle={this.toggleStart} wrapClassName='tour tour-start' className={this.props.className} backdrop={true}>
+          <ModalHeader toggle={this.toggle}>Welcome to Worldview!</ModalHeader>
           <ModalBody>
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            <div className="tour-intro">
+              <p className="intro">
+                The NASA Worldview app provides a satellite's perspective of the planet as it
+                looks today and as it has in the past. Click an event below to analyze the event in
+                great detail within the application. These guides will walk you through new and
+                create ways to use Worldview. <a href="#" title="Start using Worldview">Start using Worldview <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+              </p>
+            </div>
+            <div className="tour-box-container">
+              <div className="tour-box-row">
+                <a href="#" className="tour-box wildfire" onClick={this.props.toggleInProgress}>
+                  <div className="tour-box-content">
+                    <div className="tour-box-header">
+                      <h3 className="tour-box-title">
+                        Wildfire Event<br />
+                        Wildfire Event<br />
+                        Wildfire Event
+                      </h3>
+                    </div>
+                    <div className="tour-box-description">
+                      <p>Lorem ipsum dolor sit amet, consect adipiscing elit. Nam eget quam id turpis sceler isque faucibo. Etiam faucibo nisi dignissim consequat rut. Nullam rhoncus placerat posuere. Lorem ipsum dolor sit amet.</p>
+                    </div>
+                  </div>
+                </a>
+                <a href="#" className="tour-box volcano" onClick={this.props.toggleInProgress}>
+                  <div className="tour-box-content">
+                    <div className="tour-box-header">
+                      <h3 className="tour-box-title">
+                        Volcano Event<br />
+                        Volcano Event
+                      </h3>
+                    </div>
+                    <div className="tour-box-description">
+                      <p>Lorem ipsum dolor sit amet, consect adipiscing elit. Nam eget quam id turpis sceler isque faucibo. Etiam faucibo nisi dignissim consequat rut. Nullam rhoncus placerat posuere. Lorem ipsum dolor sit amet.</p>
+                    </div>
+                  </div>
+                </a>
+                <a href="#" className="tour-box snow" onClick={this.props.toggleInProgress}>
+                  <div className="tour-box-content">
+                    <div className="tour-box-header">
+                      <h3 className="tour-box-title">Snow Event</h3>
+                    </div>
+                    <div className="tour-box-description">
+                      <p>Lorem ipsum dolor sit amet, consect adipiscing elit. Nam eget quam id turpis sceler isque faucibo. Etiam faucibo nisi dignissim consequat rut. Nullam rhoncus placerat posuere. Lorem ipsum dolor sit amet.</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div className="tour-box-row">
+                <a href="#" className="tour-box sea-and-lake-ice" onClick={this.props.toggleInProgress}>
+                  <div className="tour-box-content">
+                    <div className="tour-box-header">
+                      <h3 className="tour-box-title">Sea and Lake Ice Event</h3>
+                    </div>
+                    <div className="tour-box-description">
+                      <p>Lorem ipsum dolor sit amet, consect adipiscing elit. Nam eget quam id turpis sceler isque faucibo. Etiam faucibo nisi dignissim consequat rut. Nullam rhoncus placerat posuere. Lorem ipsum dolor sit amet.</p>
+                    </div>
+                  </div>
+                </a>
+                <a href="#" className="tour-box iceberg" onClick={this.props.toggleInProgress}>
+                  <div className="tour-box-content">
+                    <div className="tour-box-header">
+                      <h3 className="tour-box-title">Iceberg Event</h3>
+                    </div>
+                    <div className="tour-box-description">
+                      <p>Lorem ipsum dolor sit amet, consect adipiscing elit. Nam eget quam id turpis sceler isque faucibo. Etiam faucibo nisi dignissim consequat rut. Nullam rhoncus placerat posuere. Lorem ipsum dolor sit amet.</p>
+                    </div>
+                  </div>
+                </a>
+                <a href="#" className="tour-box water-color" onClick={this.props.toggleInProgress}>
+                  <div className="tour-box-content">
+                    <div className="tour-box-header">
+                      <h3 className="tour-box-title">Water Color Event</h3>
+                    </div>
+                    <div className="tour-box-description">
+                      <p>Lorem ipsum dolor sit amet, consect adipiscing elit. Nam eget quam id turpis sceler isque faucibo. Etiam faucibo nisi dignissim consequat rut. Nullam rhoncus placerat posuere. Lorem ipsum dolor sit amet.</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div className="tour-box-row">
+                <a href="#" className="tour-box dust-and-haze" onClick={this.props.toggleInProgress}>
+                  <div className="tour-box-content">
+                    <div className="tour-box-header">
+                      <h3 className="tour-box-title">Dust and Haze Event</h3>
+                    </div>
+                    <div className="tour-box-description">
+                      <p>Lorem ipsum dolor sit amet, consect adipiscing elit. Nam eget quam id turpis sceler isque faucibo. Etiam faucibo nisi dignissim consequat rut. Nullam rhoncus placerat posuere. Lorem ipsum dolor sit amet.</p>
+                    </div>
+                  </div>
+                </a>
+                <a href="#" className="tour-box severe-storm" onClick={this.props.toggleInProgress}>
+                  <div className="tour-box-content">
+                    <div className="tour-box-header">
+                      <h3 className="tour-box-title">Severe Storm Event</h3>
+                    </div>
+                    <div className="tour-box-description">
+                      <p>Lorem ipsum dolor sit amet, consect adipiscing elit. Nam eget quam id turpis sceler isque faucibo. Etiam faucibo nisi dignissim consequat rut. Nullam rhoncus placerat posuere. Lorem ipsum dolor sit amet.</p>
+                    </div>
+                  </div>
+                </a>
+                <a href="#" className="tour-box man-made" onClick={this.props.toggleInProgress}>
+                  <div className="tour-box-content">
+                    <div className="tour-box-header">
+                      <h3 className="tour-box-title">Man Made Event</h3>
+                    </div>
+                    <div className="tour-box-description">
+                      <p>Lorem ipsum dolor sit amet, consect adipiscing elit. Nam eget quam id turpis sceler isque faucibo. Etiam faucibo nisi dignissim consequat rut. Nullam rhoncus placerat posuere. Lorem ipsum dolor sit amet.</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
           </ModalBody>
-          <ModalFooter>
-            <Button color="primary" onClick={this.toggle}>Do Something</Button>{' '}
-            <Button color="secondary" onClick={this.toggle}>Cancel</Button>
-          </ModalFooter>
         </Modal>
       </div>
     );
   }
 }
 
-export default ModalExample;
+export default ModalStart;
