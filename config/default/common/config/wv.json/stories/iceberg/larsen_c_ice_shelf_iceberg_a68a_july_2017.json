@@ -7,7 +7,12 @@
       "description": "Explore the Larsen C Ice Shelf using different map projections, zoom levels and layers. Use the event tab to quickly acess other events.",
       "backgroundImage": "background.png",
       "backgroundImageHover": "",
-      "readMoreLinks": "https://earthdata.nasa.gov/larsen-c-ice-shelf-calving",
+      "readMoreLinks": [
+        {
+          "title": "Earthdata - Larsen C Ice Shelf Calving",
+          "link": "https://earthdata.nasa.gov/larsen-c-ice-shelf-calving"
+        }
+      ],
       "steps": [
         {
           "id": "001",
