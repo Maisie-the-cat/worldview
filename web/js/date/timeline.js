@@ -1,6 +1,9 @@
 import util from '../util/util';
 import d3 from 'd3';
+import React from 'react';
+import ReactDOM from 'react-dom';
 import googleTagManager from 'googleTagManager';
+import Timeline from '../components/timeline/timeline';
 
 export function timeline(models, config, ui) {
   var self = {};
@@ -21,6 +24,7 @@ export function timeline(models, config, ui) {
   };
 
   self.getWidth = function() {
+
     self.width =
       $(window).outerWidth(true) -
       $('#timeline-header').outerWidth(true) -
@@ -28,6 +32,7 @@ export function timeline(models, config, ui) {
       self.margin.left -
       self.margin.right +
       28;
+      console.log(self.width)
     return self.width;
   };
 
@@ -67,20 +72,21 @@ export function timeline(models, config, ui) {
     }
   };
 
-  self.expandNow = function() {
-    self.expand(true);
-  };
+  // self.expandNow = function() {
+  //   self.expand(true);
+  // };
 
   self.collapse = function(now) {
+    now = now || false;
     var tl = $('#timeline-footer');
     if (!tl.is(':hidden')) {
       self.toggle(now);
     }
   };
 
-  self.collapseNow = function() {
-    self.collapse(true);
-  };
+  // self.collapseNow = function() {
+  //   self.collapse(true);
+  // };
 
   self.resize = function() {
     var small = util.browser.small || util.browser.constrained;
@@ -114,6 +120,7 @@ export function timeline(models, config, ui) {
 
       self.axis.select('line:first-child').attr('x2', self.width);
     }
+    self.reactComponent.setState({ width: self.getWidth() });
   };
 
   self.setClip = function() {
@@ -132,8 +139,36 @@ export function timeline(models, config, ui) {
     }, 50);
   };
 
+  var changeDate = (date) => {
+    self.reactComponent.setState({ selectedDate: date });
+  };
+
+  var incrementDate = (timeScale, increment) => {
+    // self.expand(true);
+    // console.log(timeScale, increment)
+    // models.date.add(timeScale, increment);
+    self.input.animateByIncrement(increment, timeScale);
+  };
+
+  var getInitialProps = () => {
+    return {
+      width: self.width,
+      height: self.height,
+      selectedDate: models.date[models.date.activeDate],
+      changeDate: changeDate,
+      timeScale: 'day',
+      incrementDate: incrementDate
+    };
+  };
+
   var drawContainers = function() {
     self.getWidth();
+    console.log(self.width)
+    let initialProps = getInitialProps();
+    self.reactComponent = ReactDOM.render(
+      React.createElement(Timeline, initialProps),
+      document.getElementById('timelineContainer')
+    );
 
     self.svg = d3
       .select('#timeline-footer')
@@ -196,7 +231,15 @@ export function timeline(models, config, ui) {
       .attr('transform', 'translate(0,16)');
     self.animboundary.append('g').attr('id', 'wv-rangeselector-case');
   };
+
+  var updateReactTimelineDate = function() {
+    let selectedDate = models.date[models.date.activeDate];
+    // console.log(selectedDate)
+    self.reactComponent.setState({ selectedDate: selectedDate });
+  };
+
   var updateTimeUi = function() {
+    updateReactTimelineDate();
     self.input.update();
     self.pick.shiftView();
   };
@@ -252,7 +295,7 @@ export function timeline(models, config, ui) {
 
     if (util.browser.localStorage) {
       if (localStorage.getItem('timesliderState') === 'collapsed') {
-        self.collapseNow();
+        self.collapse(true);
       }
     }
 
