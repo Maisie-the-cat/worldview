@@ -10,7 +10,7 @@ prog = os.path.basename(__file__)
 base_dir = os.path.join(os.path.dirname(__file__), "..")
 version = "3.0.0"
 help_description = """\
-Converts colormaps to JSON files
+Converts vector styles to JSON files
 """
 
 parser = OptionParser(usage="Usage: %s <config_file> <vectorstyles_input_dir> <output_dir>" % prog,
