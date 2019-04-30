@@ -10,7 +10,8 @@
             "layergroup": [
               "GOES"
             ],
-            "inactive": false
+            "inactive": true,
+            "period": "subdaily"
         }
     }
 }
