@@ -38,6 +38,7 @@ class ImageDownloadContainer extends Component {
         y2: screenHeight / 2 + 100
       }
     };
+    this.onBoundaryChange = this.onBoundaryChange.bind(this);
   }
   onBoundaryChange(boundaries) {
     const { screenWidth, screenHeight } = this.props;
@@ -101,7 +102,7 @@ class ImageDownloadContainer extends Component {
           maxWidth={screenWidth}
           width={getPercentageFromPixel(screenWidth, x2 - x)}
           height={getPercentageFromPixel(screenHeight, y2 - y)}
-          onChange={debounce(this.onBoundaryChange.bind(this), 10)}
+          onChange={debounce(this.onBoundaryChange, 10)}
           onClose={onClose}
           bottomLeftStyle={{
             left: x,
