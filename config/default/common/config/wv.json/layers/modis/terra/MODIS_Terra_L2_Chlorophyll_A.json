@@ -5,7 +5,7 @@
       "title": "Chlorophyll A (L2)",
       "subtitle": "Terra / MODIS",
       "description": "modis/terra/MODIS_Terra_L2_Chlorophyll_A",
-      "tags": "aod",
+      "tags": "ocean color",
       "group": "overlays",
       "layergroup": [
         "modis",
@@ -16,11 +16,6 @@
       "tracks": [
         "OrbitTracks_Terra_Descending"
       ],
-      "projections": {
-        "geographic": {
-          "source": "GIBS:geographic"
-        }
-      },
       "daynight": [
         "day"
       ]

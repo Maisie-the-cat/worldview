@@ -5,7 +5,7 @@
       "title": "Sea Surface Temperature (Day, L2)",
       "subtitle": "Terra / MODIS",
       "description": "modis/terra/MODIS_Terra_L2_Sea_Surface_Temp_Day",
-      "tags": "aod",
+      "tags": "sst",
       "group": "overlays",
       "layergroup": [
         "modis",
@@ -16,11 +16,6 @@
       "tracks": [
         "OrbitTracks_Terra_Descending"
       ],
-      "projections": {
-        "geographic": {
-          "source": "GIBS:geographic"
-        }
-      },
       "daynight": [
         "day"
       ]
