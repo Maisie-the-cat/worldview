@@ -1,5 +1,6 @@
 const { assertCategories } = require('../../reuseables/layer-picker.js');
 const skipTour = require('../../reuseables/skip-tour.js');
+
 const {
   addLayers,
   categoriesNav,
