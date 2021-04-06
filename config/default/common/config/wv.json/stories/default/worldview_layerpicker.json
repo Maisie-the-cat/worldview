@@ -1,0 +1,189 @@
+{
+  "stories": {
+    "worldview_layerpicker": {
+      "id": "worldview_layerpicker",
+      "type": "default",
+      "title": "Worldview's Layer Picker",
+      "description": "Discover all the imagery and imagery visualizations available in Worldview!",
+      "backgroundImage": "",
+      "backgroundImageHover": "",
+      "readMoreLinks": [],
+      "steps": [
+        {
+          "id": "001",
+          "description": "step001.html",
+          "stepLink": "v=-108.00920361862684,-63.57842410029712,116.2759949373298,68.07713930391033&lg=false&tr=worldview_intro&t=2021-03-22-T16%3A21%3A03Z",
+          "joyride": {
+            "continuous": true,
+            "spotlightClicks": true,
+            "steps": [
+              {
+                "target": "#productsHolder",
+                "content": "To start, let's explore the Layers, Events and Data tabs.",
+                "placement": "right-start"
+              },
+              {
+                "target": "#layers-sidebar-tab",
+                "title": "Layer List",
+                "content": "The Layer List shows all the imagery layers that are loaded on the map. Base layers under the overlays and only the top most activated base layer will display.",
+                "placementBeacon": "top"
+              },
+              {
+                "target": "#events-sidebar-tab",
+                "title": "Events",
+                "content": "Select the Events tab to view a curated list of current natural events around the world.",
+                "placementBeacon": "right"
+              },
+              {
+                "target": "#download-sidebar-tab",
+                "title": "Data Download",
+                "content": "Select the Data tab to download the underlying data for the imagery layers displayed on the map. Once you have selected your desired layer it will direct you to Earthdata Search to download the data.",
+                "placementBeacon": "right"
+              },
+              {
+                "target": "#timeline",
+                "title": "Timeline",
+                "content": "The Timeline allows you to choose the date of observation and much more!",
+                "placementBeacon": "right"
+              },
+              {
+                "target": "#date-selector-main",
+                "title": "Date Selector",
+                "content": "Change the date (and time if you have Geostationary layers loaded) by selecting and typing into the date fields, clicking on the up and down arrows by each field.",
+                "placementBeacon": "right"
+              },
+              {
+              "target": "#timeline-interval-btn-container",
+              "title": "Interval Selector",
+              "content": "Select the timeline interval you are interested in, or set your own.",
+              "placementBeacon": "right"
+            },
+            {
+              "target": "#zoom-buttons-group",
+              "content": "Use the back and forward arrows to step backward or forward in time according to the selected interval.",
+              "placementBeacon": "right"
+            },
+              {
+                "target": "#animate-button",
+                "title": "Timeline Animation",
+                "content": "Animate the imagery by clicking on the video camera icon. Click on Play in the animation box to watch the imagery change day by day. You can even  export it as an animated GIF.",
+                "placementBeacon": "right"
+              },
+              {
+                "target": "#timeline-layer-coverage-panel-handle",
+                "title": "Timeline Layer Coverage",
+                "content": "Click here to open the timeline layer coverage panel. Temporal availability of active time-varying layers are shown as a set of striped horizontal blue lines in the panel. The total temporal coverage of the layers is shown on the far right.",
+                "placementBeacon": "right"
+              },
+              {
+                "target": ".zoom-level-change",
+                "title": "Timescale Zoom",
+                "content": "Adjust the timeline view to view the timescale in years, months, and days (And, hours and minutes if you have a Geostationary layer loaded).",
+                "placementBeacon": "right"
+              },
+              {
+                "target": "#location-search-wrapper",
+                "content": "Use Location Search by entering a place name or coordinates to place a map marker on the map. Conversely, place a map marker on the map to find out the place name and coordinates",
+                "placementBeacon": "bottom"
+              },
+              {
+                "target": "#wv-link-button",
+                "content": "Save the URL of the current state of the website and share it with your friends!",
+                "placementBeacon": "bottom"
+              },
+              {
+                "target": "#wv-proj-button",
+                "content": "The \"Globe\" icon allows you to change the projection from Geographic to Arctic or Antarctic.",
+                "placementBeacon": "bottom"
+              },
+              {
+                "target": "#wv-image-button",
+                "content": "The \"Camera\" icon allows you to take a snapshot of the imagery show on the map.",
+                "placementBeacon": "bottom"
+              },
+              {
+                "target": "#wv-info-button",
+                "content": "Here you may provide feedback, initiate tour stories, access Worldview's source code, find out what we've been working on recently with \"What's new\", read notifications, find background information, and access Distraction Free mode. It which removes all of the unnecessary elements so you can focus solely on the map.",
+                "placementBeacon": "bottom"
+              },
+              {
+                "target": ".wv-zoom-buttons",
+                "content": "Use these to zoom in and out of the map. Alternatively, use your mouse scroll wheel or trackpad.",
+                "placementBeacon": "left"
+              },
+              {
+                "target": "#wv-measure-button",
+                "content": "Measure Distance and Area in kilometers (km) or miles (mi) and export as GeoJSON.",
+                "placementBeacon": "left"
+              },
+              {
+                "target": "#ol-coords-case",
+                "content": "When outside of the tour mode, you can hover the cursor on the map to see the map coordinates here. Click on the coordinates to change map coordinates between Degrees Minutes Seconds, Decimal Degrees, and Degrees Decimal Minutes",
+                "placementBeacon": "left"
+              }
+            ]
+          }
+        },
+        {
+          "id": "002",
+          "description": "step002.html",
+          "stepLink": "v=-108.00920361862684,-63.57842410029712,116.2759949373298,68.07713930391033&lg=false&tr=worldview_intro&t=2021-03-22-T16%3A21%3A03Z",
+          "joyride": {
+            "continuous": true,
+            "disableOverlayClose": true,
+            "hideCloseButton": true,
+            "eventTriggersIncrement": true,
+            "steps": [
+              {
+                "target": "#layers-add",
+                "title": "Layer Picker",
+                "content": "The Layer Picker allows you to browse and search for imagery layers. Click \"+Add Layers\" to learn more!",
+                "placement": "bottom",
+                "spotlightClicks": true,
+                "hideNextButton": true
+              },
+              {
+                "target": "#categories-nav",
+                "title": "Layer Browsing",
+                "content": "Here you can discover and add relevant layers sorted by Hazards and Disasters categories, by Science Discipline, or by Featured, which include new and noteworthy imagery layers. The most recent layers you've added will show in the \"Recent\" tab making it easier to find your favorites on return vists.",
+                "placement": "left",
+                "hideBackButton": true
+              },
+              {
+                "target": "#layers-search-input",
+                "title": "Layer Search",
+                "content": "The Search bar allows free text searching for layers. Try searching for \"cloud\".",
+                "placement": "left",
+                "spotlightClicks": true,
+                "hideNextButton": true
+              },
+              {
+                "target": ".facet-container",
+                "title": "Faceted Filtering",
+                "content": "You can use the facets to further refine your results.",
+                "placement": "right-start",
+                "placementBeacon": "top",
+                "hideBackButton": true,
+                "spotlightClicks": true
+              },
+              {
+                "target": ".search-row:first-of-type",
+                "title": "Search Results",
+                "content": "Click on a search result entry to see the details for the layer. You can also click the checkbox to add a layer to the map.",
+                "placement": "bottom",
+                "spotlightClicks": true
+              },
+              {
+                "target": ".layer-detail-container",
+                "title": "Layer Details",
+                "content": "Information about the layer including temporal coverage, a description of the imagery layer and reference links can be seen here.  You can also click on \"+ Add Layer\" to add or \"+ Remove Layer\" remove a layer from the map.",
+                "placement": "left",
+                "spotlightClicks": true
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
