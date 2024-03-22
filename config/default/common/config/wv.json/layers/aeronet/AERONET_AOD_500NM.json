@@ -5,7 +5,7 @@
       "title": "AERONET AOD 500nm",
       "subtitle": "AERONET",
       "description": "aeronet/AERONET_AOD_500NM",
-      "period": "daily",
+      "period": "subdaily",
       "group": "overlays",
       "tags": "vectors aeronet aod",
       "type": "vector",
@@ -13,6 +13,14 @@
       "vectorStyle": {
         "id": "AERONET_AOD_500NM"
       },
+      "startDate": "1992-01-01T00:00:00Z",
+      "dateRanges": [
+        {
+          "startDate": "1992-01-01T00:00:00Z",
+          "endDate": "2024-03-22T23:59:00Z",
+          "dateInterval": "60"
+        }
+      ],
       "wrapX": true,
       "projections": {
         "geographic": {
